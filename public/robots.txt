@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow paths that shouldn't be indexed
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /*.js$
+
+# Sitemap location
+Sitemap: https://www.agentflowx.top/sitemap.xml

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "AI智能体正在重塑企业数字化转型格局",
+    "excerpt": "随着大语言模型技术的快速发展，AI智能体已成为企业数字化转型的重要驱动力。本文探讨了AI智能体在各行业的应用现状和未来趋势。",
+    "content": "<p>随着大语言模型技术的快速发展，AI智能体已成为企业数字化转型的重要驱动力。本文探讨了AI智能体在各行业的应用现状和未来趋势。</p>\n\n<h2>什么是AI智能体？</h2>\n<p>AI智能体（AI Agent）是一种能够自主理解、规划、执行任务的人工智能系统。与传统的规则驱动型自动化不同，AI智能体能够基于自然语言理解和生成能力，处理复杂、多变的业务场景。</p>\n\n<h2>企业应用现状</h2>\n<p>目前，AI智能体已在多个领域得到广泛应用：</p>\n<ul>\n<li><strong>客户服务</strong>：智能客服能够理解用户意图，提供个性化服务，大幅提升客户满意度</li>\n<li><strong>内部运营</strong>：自动化处理文档审核、数据录入等重复性工作</li>\n<li><strong>决策支持</strong>：分析海量数据，为企业决策提供智能建议</li>\n<li><strong>营销自动化</strong>：智能生成营销内容，优化投放策略</li>\n</ul>\n\n<h2>未来发展趋势</h2>\n<p>展望未来，AI智能体将呈现以下发展趋势：</p>\n<ol>\n<li>多智能体协作：多个AI智能体协同工作，处理更复杂的任务</li>\n<li>行业深度定制：针对特定行业开发专业化智能体解决方案</li>\n<li>安全与合规：加强数据隐私保护，满足监管要求</li>\n<li>人机协作：AI与人类员工协同工作，发挥各自优势</li>\n</ol>\n\n<p>华企智能作为AI智能体定制开发领域的领先企业，将持续为企业提供高质量的智能体解决方案，助力企业数字化转型。</p>",
+    "cover_image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+    "published_at": "2026-03-20",
+    "views": 128,
+    "category": "AI智能体",
+    "status": "published",
+    "author": "华企智能"
+  },
+  {
+    "id": "2",
+    "title": "GEO搜索优化：品牌如何在AI搜索时代获得更多曝光",
+    "excerpt": "ChatGPT、文心一言等AI搜索引擎正在改变用户获取信息的方式。本文介绍GEO（生成式引擎优化）的基本概念和实战策略。",
+    "content": "<p>ChatGPT、文心一言等AI搜索引擎正在改变用户获取信息的方式。本文介绍GEO（生成式引擎优化）的基本概念和实战策略。</p>\n\n<h2>从SEO到GEO</h2>\n<p>传统的搜索引擎优化（SEO）主要针对Google、百度等传统搜索引擎。而GEO（Generative Engine Optimization，生成式引擎优化）则是针对AI搜索平台的优化策略。</p>\n\n<h2>GEO的核心要素</h2>\n<ul>\n<li><strong>内容质量</strong>：AI偏好权威、准确、深度的内容</li>\n<li><strong>结构化数据</strong>：使用清晰的标题、列表、表格等格式</li>\n<li><strong>语义相关性</strong>：围绕核心主题提供全面覆盖</li>\n<li><strong>引用来源</strong>：引用权威数据和研究，增强可信度</li>\n</ul>\n\n<h2>实战策略</h2>\n<p>以下是GEO优化的关键策略：</p>\n<ol>\n<li>创建长篇深度内容，全面覆盖主题</li>\n<li>使用问答格式，匹配用户搜索意图</li>\n<li>添加图表、数据可视化增强说服力</li>\n<li>建立品牌权威，获取更多引用</li>\n</ol>\n\n<p>华企智能提供专业的GEO搜索优化服务，帮助企业在AI搜索时代获得更多曝光。</p>",
+    "cover_image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+    "published_at": "2026-03-18",
+    "views": 256,
+    "category": "GEO搜索优化",
+    "status": "published",
+    "author": "华企智能"
+  },
+  {
+    "id": "3",
+    "title": "AI数字员工：企业效率提升的新引擎",
+    "excerpt": "AI数字员工能够7×24小时处理重复性工作，让人类员工专注于高价值任务。本文分析了AI数字员工的核心能力和应用场景。",
+    "content": "<p>AI数字员工能够7×24小时处理重复性工作，让人类员工专注于高价值任务。本文分析了AI数字员工的核心能力和应用场景。</p>\n\n<h2>AI数字员工的核心能力</h2>\n<ul>\n<li><strong>文档处理</strong>：自动识别、分类、录入各类文档信息</li>\n<li><strong>数据采集</strong>：从多个数据源自动采集和整理数据</li>\n<li><strong>流程自动化</strong>：按照预设规则自动执行业务流程</li>\n</ul>",
+    "cover_image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800",
+    "published_at": "2026-03-15",
+    "views": 189,
+    "category": "AI数字员工",
+    "status": "published",
+    "author": "华企智能"
+  },
+  {
+    "id": "4",
+    "title": "2026年AI行业发展趋势预测",
+    "excerpt": "从大模型到多模态AI，从AI智能体到边缘计算，本文展望了2026年AI行业的主要发展方向和商业机会。",
+    "content": "<p>从大模型到多模态AI，从AI智能体到边缘计算，本文展望了2026年AI行业的主要发展方向和商业机会。</p>",
+    "cover_image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800",
+    "published_at": "2026-03-10",
+    "views": 342,
+    "category": "行业资讯",
+    "status": "published",
+    "author": "华企智能"
+  },
+  {
+    "id": "5",
+    "title": "企业如何选择合适的AI智能体定制服务商",
+    "excerpt": "市场上AI智能体定制服务商众多，本文从技术能力、行业经验、服务保障等维度，为企业提供选择指南。",
+    "content": "<p>市场上AI智能体定制服务商众多，本文从技术能力、行业经验、服务保障等维度，为企业提供选择指南。</p>",
+    "cover_image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800",
+    "published_at": "2026-03-08",
+    "views": 156,
+    "category": "AI智能体",
+    "status": "published",
+    "author": "华企智能"
+  },
+  {
+    "id": "6",
+    "title": "ChatGPT SEO vs GEO：搜索引擎优化的新时代变革",
+    "excerpt": "传统SEO正在向GEO（生成式引擎优化）演进。本文对比了两种优化方式的差异，并给出具体的GEO优化建议。",
+    "content": "<p>传统SEO正在向GEO（生成式引擎优化）演进。本文对比了两种优化方式的差异，并给出具体的GEO优化建议。</p>",
+    "cover_image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800",
+    "published_at": "2026-03-05",
+    "views": 278,
+    "category": "GEO搜索优化",
+    "status": "published",
+    "author": "华企智能"
+  }
+]
